@@ -1,0 +1,43 @@
+name: reproducir-analisis
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    env:
+      LANG: C.UTF-8
+      STRICT: "1"
+      REQUIRE_ARIAL: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar fuente Arial (Microsoft Core Fonts)
+        run: |
+          echo "ttf-mscorefonts-installer msttcorefonts/accepted-mscorefonts-eula select true" | sudo debconf-set-selections
+          sudo apt-get update -q && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -q ttf-mscorefonts-installer
+          sudo fc-cache -f && fc-match Arial
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          use-public-rspm: true
+      - name: Instalar paquetes de R
+        run: Rscript -e 'install.packages(c("jsonlite","xml2","ggplot2","scales","png","jpeg","patchwork","ragg","systemfonts"))'
+      - name: Ejecutar análisis completo (descarga, verificación, estadística, figuras)
+        run: Rscript run_all.R
+      - name: Publicar resultados en la rama 'resultados'
+        if: always()
+        run: |
+          mkdir -p /tmp/res && cp -r outputs /tmp/res/ && mkdir -p /tmp/res/data_raw && cp data/raw/wdi_* /tmp/res/data_raw/ 2>/dev/null || true
+          git config user.name 'github-actions[bot]'; git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git checkout --orphan resultados && git rm -rq --cached . && git clean -fdq -e /tmp
+          cp -r /tmp/res/. . && git add -f outputs data_raw && git commit -qm "Resultados de la ejecución ${GITHUB_RUN_ID}" && git push -f origin resultados
+      - name: Subir resultados
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: resultados
+          path: |
+            outputs/
+            data/raw/

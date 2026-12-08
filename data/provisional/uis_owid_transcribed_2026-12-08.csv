@@ -1,0 +1,29 @@
+indicator,entity,wb_code,year,value,provenance
+GB.XPD.RSDV.GD.ZS,Mexico,MEX,2018,0.29816,OWID research-spending-gdp.csv read via web fetch on 2026-12-08 (transcribed; to be replaced by World Bank API download)
+GB.XPD.RSDV.GD.ZS,Mexico,MEX,2019,0.27629,idem
+GB.XPD.RSDV.GD.ZS,Mexico,MEX,2020,0.29185,idem
+GB.XPD.RSDV.GD.ZS,Mexico,MEX,2021,0.27305,idem
+GB.XPD.RSDV.GD.ZS,Mexico,MEX,2022,0.25727,idem
+GB.XPD.RSDV.GD.ZS,Mexico,MEX,2023,0.26746,idem
+GB.XPD.RSDV.GD.ZS,Mexico,MEX,2024,0.25372,idem
+GB.XPD.RSDV.GD.ZS,Colombia,COL,2020,0.2894,idem
+GB.XPD.RSDV.GD.ZS,Chile,CHL,2022,0.39205,idem
+GB.XPD.RSDV.GD.ZS,Argentina,ARG,2023,0.60111,idem
+GB.XPD.RSDV.GD.ZS,Latin America & Caribbean,LCN,2023,0.68268156,idem
+GB.XPD.RSDV.GD.ZS,Brazil,BRA,2023,1.1938,idem
+GB.XPD.RSDV.GD.ZS,European Union,EUU,2023,2.2627733,idem
+GB.XPD.RSDV.GD.ZS,High income,HIC,2023,2.875434,idem
+SP.POP.SCIE.RD.P6,Mexico,MEX,2018,342.55972,idem (researchers-in-rd-per-million-people.csv)
+SP.POP.SCIE.RD.P6,Mexico,MEX,2019,355.30353,idem
+SP.POP.SCIE.RD.P6,Mexico,MEX,2020,369.0419,idem
+SP.POP.SCIE.RD.P6,Mexico,MEX,2021,384.76538,idem
+SP.POP.SCIE.RD.P6,Mexico,MEX,2022,401.9285,idem
+SP.POP.SCIE.RD.P6,Mexico,MEX,2023,419.4436,idem
+SP.POP.SCIE.RD.P6,Mexico,MEX,2024,438.24496,idem
+SP.POP.SCIE.RD.P6,Chile,CHL,2022,707.0557,idem
+SP.POP.SCIE.RD.P6,Argentina,ARG,2023,1312.7528,idem
+SP.POP.SCIE.RD.P6,China,CHN,2023,2107.27,idem
+SP.POP.SCIE.RD.P6,Spain,ESP,2023,3653.803,idem
+SP.POP.SCIE.RD.P6,High income,HIC,2022,4606.613,idem
+SP.POP.SCIE.RD.P6,European Union,EUU,2023,4741.4146,idem
+SP.POP.SCIE.RD.P6,"Korea, Rep.",KOR,2023,9471.825,idem

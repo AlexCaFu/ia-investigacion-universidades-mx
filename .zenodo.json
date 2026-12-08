@@ -1,0 +1,27 @@
+{
+  "title": "Adopción de inteligencia artificial en la investigación: código y datos de verificación",
+  "upload_type": "software",
+  "description": "Proyecto en R que descarga los indicadores UNESCO-UIS/Banco Mundial, verifica cada cifra publicada contra el texto de su fuente (PubMed, PMC o página del editor), recalcula los análisis estadísticos y genera las figuras y el graphical abstract del artículo de perspectiva sobre adopción de inteligencia artificial en universidades públicas mexicanas.",
+  "creators": [
+    {
+      "name": "Valles Baca, Herik Germán",
+      "orcid": "0000-0002-6424-7171",
+      "affiliation": "Facultad de Economía Internacional, Universidad Autónoma de Chihuahua"
+    },
+    {
+      "name": "Cabrera-Fuentes, Héctor Alejandro",
+      "orcid": "0000-0002-8502-7098"
+    }
+  ],
+  "license": "MIT",
+  "language": "spa",
+  "keywords": [
+    "inteligencia artificial",
+    "universidades públicas",
+    "México",
+    "reproducibilidad",
+    "R"
+  ],
+  "access_right": "open",
+  "version": "1.0.0"
+}
