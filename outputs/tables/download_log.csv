@@ -1,0 +1,3 @@
+"indicator","url","status"
+"GB.XPD.RSDV.GD.ZS","https://api.worldbank.org/v2/country/MEX;ARG;BRA;CHL;COL;CHN;ESP;KOR;LCN;EUU;HIC/indicator/GB.XPD.RSDV.GD.ZS?format=json&date=2015:2025&per_page=2000","descargado"
+"SP.POP.SCIE.RD.P6","https://api.worldbank.org/v2/country/MEX;ARG;BRA;CHL;COL;CHN;ESP;KOR;LCN;EUU;HIC/indicator/SP.POP.SCIE.RD.P6?format=json&date=2015:2025&per_page=2000","descargado"

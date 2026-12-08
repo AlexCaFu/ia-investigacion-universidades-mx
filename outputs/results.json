@@ -1,0 +1,177 @@
+{
+  "data_source": "World Bank API (descarga directa)",
+  "run_time": "2026-12-08 22:28:41 UTC",
+  "mx_rd_series": [
+    {
+      "year": 2018,
+      "value": 0.29816
+    },
+    {
+      "year": 2019,
+      "value": 0.27629
+    },
+    {
+      "year": 2020,
+      "value": 0.29185
+    },
+    {
+      "year": 2021,
+      "value": 0.27305
+    },
+    {
+      "year": 2022,
+      "value": 0.25727
+    },
+    {
+      "year": 2023,
+      "value": 0.26746
+    },
+    {
+      "year": 2024,
+      "value": 0.25372
+    }
+  ],
+  "mx_rs_series": [
+    {
+      "year": 2018,
+      "value": 342.55971
+    },
+    {
+      "year": 2019,
+      "value": 355.30353
+    },
+    {
+      "year": 2020,
+      "value": 369.04189
+    },
+    {
+      "year": 2021,
+      "value": 384.76538
+    },
+    {
+      "year": 2022,
+      "value": 401.92849
+    },
+    {
+      "year": 2023,
+      "value": 419.44361
+    },
+    {
+      "year": 2024,
+      "value": 438.24497
+    }
+  ],
+  "mx_rd_slope": -0.00662714,
+  "mx_rd_slope_CI95": [-0.01104055, -0.00221374],
+  "mx_rd_p": 0.01188035,
+  "mx_rd_R2": 0.74873583,
+  "mx_rd_change_pct": -14.90474913,
+  "mx_rs_slope": 16.00794786,
+  "mx_rs_slope_CI95": [14.76528645, 17.25060926],
+  "mx_rs_p": 4.7206122e-07,
+  "mx_rs_R2": 0.99546094,
+  "mx_rs_CAGR_pct": 4.19097681,
+  "spearman_rho": -0.92857143,
+  "spearman_p": 0.00674603,
+  "spearman_n": 7,
+  "rd_latest": [
+    {
+      "wb_code": "MEX",
+      "year": 2024,
+      "value": 0.25372
+    },
+    {
+      "wb_code": "COL",
+      "year": 2020,
+      "value": 0.2894
+    },
+    {
+      "wb_code": "CHL",
+      "year": 2022,
+      "value": 0.39205
+    },
+    {
+      "wb_code": "ARG",
+      "year": 2023,
+      "value": 0.60111
+    },
+    {
+      "wb_code": "LCN",
+      "year": 2023,
+      "value": 0.68268155
+    },
+    {
+      "wb_code": "BRA",
+      "year": 2023,
+      "value": 1.1938
+    },
+    {
+      "wb_code": "EUU",
+      "year": 2023,
+      "value": 2.26277336
+    },
+    {
+      "wb_code": "HIC",
+      "year": 2023,
+      "value": 2.87543397
+    }
+  ],
+  "rs_latest": [
+    {
+      "wb_code": "MEX",
+      "year": 2024,
+      "value": 438.24497
+    },
+    {
+      "wb_code": "CHL",
+      "year": 2022,
+      "value": 707.0557
+    },
+    {
+      "wb_code": "ARG",
+      "year": 2023,
+      "value": 1312.75278
+    },
+    {
+      "wb_code": "CHN",
+      "year": 2023,
+      "value": 2107.27003
+    },
+    {
+      "wb_code": "ESP",
+      "year": 2023,
+      "value": 3653.80306
+    },
+    {
+      "wb_code": "HIC",
+      "year": 2022,
+      "value": 4606.61271342
+    },
+    {
+      "wb_code": "EUU",
+      "year": 2023,
+      "value": 4741.41445147
+    },
+    {
+      "wb_code": "KOR",
+      "year": 2023,
+      "value": 9471.82543
+    }
+  ],
+  "ratio_rd_HIC_MX": 11.33309935,
+  "ratio_rd_LCN_MX": 2.69068874,
+  "ratio_rs_KOR_MX_2023": 22.58188039,
+  "ratio_rs_EUU_MX_2023": 11.30405694,
+  "mohanty_ds1_acc": 0.31404959,
+  "mohanty_ds1_wilson": [0.23815378, 0.40138905],
+  "mohanty_ds1_clopper": [0.23274451, 0.40470783],
+  "mohanty_diff_pp": 67.94504132,
+  "mohanty_z": 63.20738856,
+  "mohanty_p": 0,
+  "mohanty_ds2_integer_check": [30.25, 31.09, 31.93, 32.77],
+  "arellano_k_approx": 81,
+  "arellano_wilson": [0.47732137, 0.63689412],
+  "arellano_clopper": [0.47386249, 0.64093437],
+  "cruz_records_per_study": [430.4, 223, 265.3, 976.5],
+  "cruz_acc_wilson": [0.91576125, 0.9297302]
+}
