@@ -19,7 +19,7 @@ panel <- function(x, title, col, lines) {
 L <- function(t, s = 12, f = "plain", c = "black", h = 0.07) list(t = t, s = s, f = f, c = c, h = h)
 draw <- function() {
   grid.newpage(); pushViewport(viewport(gp = gpar(fontfamily = FONT)))
-  grid.text("Adopción de inteligencia artificial en la investigación: evidencia y estrategias institucionales\npara universidades públicas mexicanas",
+  grid.text("Inteligencia artificial y capacidad científica en universidades públicas de México:\ndatos abiertos, reproducibilidad y gobernanza",
             x = 0.025, y = 0.93, just = "left", gp = gpar(fontsize = 18, fontface = "bold", col = "black"))
   grid.text(sprintf("Valles Baca HG, Cabrera-Fuentes HA · Graphical abstract · cifras generadas por el código del repositorio (%s)", S$run_time),
             x = 0.025, y = 0.85, just = "left", gp = gpar(fontsize = 12, col = "black"))

@@ -1,8 +1,8 @@
-# Adopción de inteligencia artificial en la investigación: código y datos de verificación
+# Inteligencia artificial y capacidad científica en universidades públicas de México: código y datos de verificación
 
 Este repositorio reproduce, desde las fuentes primarias, todas las cifras, pruebas estadísticas y figuras del artículo de perspectiva:
 
-> Valles Baca, H. G. y Cabrera-Fuentes, H. A. *Adopción de inteligencia artificial en la investigación: evidencia y estrategias institucionales para universidades públicas mexicanas.* Manuscrito en preparación para *Ciencia Latina Revista Científica Multidisciplinar*. No enviado.
+> Valles Baca, H. G. y Cabrera-Fuentes, H. A. *Inteligencia artificial y capacidad científica en universidades públicas de México: datos abiertos, reproducibilidad y gobernanza.* Manuscrito en preparación para *Ciencia Latina Revista Científica Multidisciplinar*. No enviado.
 
 ## Principio
 

@@ -1,5 +1,5 @@
 {
-  "title": "Adopción de inteligencia artificial en la investigación: código y datos de verificación",
+  "title": "Inteligencia artificial y capacidad científica en universidades públicas de México: código y datos de verificación",
   "upload_type": "software",
   "description": "Proyecto en R que descarga los indicadores UNESCO-UIS/Banco Mundial, verifica cada cifra publicada contra el texto de su fuente (PubMed, PMC o página del editor), recalcula los análisis estadísticos y genera las figuras y el graphical abstract del artículo de perspectiva sobre adopción de inteligencia artificial en universidades públicas mexicanas.",
   "creators": [
@@ -19,7 +19,9 @@
     "inteligencia artificial",
     "universidades públicas",
     "México",
+    "datos abiertos",
     "reproducibilidad",
+    "gobernanza",
     "R"
   ],
   "access_right": "open",
