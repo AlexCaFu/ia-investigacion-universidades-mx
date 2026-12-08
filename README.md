@@ -16,7 +16,11 @@ OFFLINE=1 Rscript run_all.R      # sin internet: usa datos provisionales y texto
 STRICT=1 Rscript run_all.R       # falla si alguna cita textual no se encuentra
 ```
 
-Requiere R ≥ 4.1 y los paquetes `jsonlite`, `xml2`, `ggplot2`, `scales`, `png`, `jpeg`, `patchwork`, `ragg`, `systemfonts`, y la fuente Arial instalada. GitHub Actions ejecuta todo en cada cambio (`.github/workflows/reproduce.yml`) y guarda `outputs/` y `data/raw/` como artefactos.
+Requiere R ≥ 4.1 y los paquetes `jsonlite`, `xml2`, `ggplot2`, `scales`, `png`, `jpeg`, `patchwork`, `ragg`, `systemfonts`, y la fuente Arial instalada. GitHub Actions ejecuta todo en cada cambio (`.github/workflows/reproduce.yml`) y publica `outputs/` y `data/raw/` en la rama `resultados`.
+
+### Resultados archivados (v1.0.0)
+
+La carpeta `resultados_v1.0.0/` contiene la salida completa de la ejecución oficial en GitHub Actions del 2026-12-08 (con Arial instalada y `STRICT=1`): figuras 1-8 y graphical abstract (PNG, JPG y PDF), tablas de verificación, `results.json`, `PROCEDENCIA.md`, `sessionInfo.txt` y los datos descargados del Banco Mundial (`data_raw/`). No incluye los textos completos de los artículos fuente, que están protegidos por derechos de autor; el código los descarga de nuevo en cada ejecución.
 
 ## Estructura
 
