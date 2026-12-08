@@ -1,5 +1,9 @@
 # Inteligencia artificial y capacidad científica en universidades públicas de México: código y datos de verificación
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24988299.svg)](https://doi.org/10.5281/zenodo.24988299)
+
+Versión 1.0.0 archivada en Zenodo: https://doi.org/10.5281/zenodo.24988299 (DOI de todas las versiones: https://doi.org/10.5281/zenodo.24988298).
+
 Este repositorio reproduce, desde las fuentes primarias, todas las cifras, pruebas estadísticas y figuras del artículo de perspectiva:
 
 > Valles Baca, H. G. y Cabrera-Fuentes, H. A. *Inteligencia artificial y capacidad científica en universidades públicas de México: datos abiertos, reproducibilidad y gobernanza.* Manuscrito en preparación para *Ciencia Latina Revista Científica Multidisciplinar*. No enviado.
